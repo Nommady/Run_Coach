@@ -26,6 +26,6 @@ dependencies {
     implementation("com.google.android.gms:play-services-wearable:18.2.0")
     implementation("androidx.wear:wear:1.3.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.8.1")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-guava:1.8.1")
     implementation("androidx.lifecycle:lifecycle-service:2.8.4")
-    implementation("com.google.guava:guava:33.2.1-android")
 }
